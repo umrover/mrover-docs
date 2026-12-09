@@ -100,7 +100,7 @@ slots:
          void onAutonClicked();
  ```
 
-Stock classes will their own signals and slots, which you can read about on the Qt docs.
+Stock classes will have their own signals and slots, which you can read about on the Qt docs.
 
 :::note
  A *slot* is a function. The only difference is that it can receive a signal, and is defined in the *slots* section of a class.
